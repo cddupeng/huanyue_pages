@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59 (86127) - https://sketch.com -->
+    <title>btn_video_play</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M5.51892319,4.3296041 L18.5020887,7.14693196 C19.0418123,7.26405119 19.3844008,7.79652748 19.2672816,8.33625105 C19.2265911,8.52376618 19.1328115,8.69561561 18.9971324,8.83129472 L8.83129472,18.9971324 C8.44077043,19.3876567 7.80760545,19.3876567 7.41708115,18.9971324 C7.28140205,18.8614533 7.18762247,18.6896039 7.14693196,18.5020887 L4.3296041,5.51892319 C4.21248488,4.97919961 4.55507339,4.44672332 5.09479696,4.3296041 C5.23454615,4.29927873 5.37917399,4.29927873 5.51892319,4.3296041 Z" id="path-1"></path>
+        <filter x="-34.9%" y="-34.9%" width="165.6%" height="165.6%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.2 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="高保真" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用户端-视频页" transform="translate(-128.000000, -596.000000)">
+            <g id="btn_video_play" transform="translate(125.000000, 596.000000)">
+                <g id="矩形" transform="translate(12.146447, 12.146447) rotate(-225.000000) translate(-12.146447, -12.146447) ">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                    <use fill="#FAFAFA" fill-rule="evenodd" xlink:href="#path-1"></use>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

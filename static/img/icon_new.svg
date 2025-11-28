@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="21px" height="9px" viewBox="0 0 21 9" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59 (86127) - https://sketch.com -->
+    <title>icon_new</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#F1496C" offset="0%"></stop>
+            <stop stop-color="#AD4DF7" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="高保真" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用户端-首页-黑" transform="translate(-602.000000, -1336.000000)">
+            <g id="编组-7" transform="translate(120.000000, 1336.000000)">
+                <g id="编组-28" transform="translate(482.000000, 0.000000)">
+                    <path d="M4.5,0 L21,0 L21,0 L21,5 C21,7.209139 19.209139,9 17,9 L4.5,9 C2.01471863,9 3.04359188e-16,6.98528137 0,4.5 C-3.04359188e-16,2.01471863 2.01471863,4.56538782e-16 4.5,0 Z" id="矩形" fill="url(#linearGradient-1)"></path>
+                    <text id="new" font-family="Helvetica-Bold, Helvetica" font-size="7.5" font-weight="bold" line-spacing="7" letter-spacing="-0.2" fill="#040404">
+                        <tspan x="2.38183594" y="9.22192383">NEW</tspan>
+                    </text>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

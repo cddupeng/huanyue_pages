@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59 (86127) - https://sketch.com -->
+    <title>btn_video_volume</title>
+    <desc>Created with Sketch.</desc>
+    <g id="高保真" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用户端-视频页" transform="translate(-801.000000, -596.000000)" stroke="#FAFAFA" stroke-width="2.11764706">
+            <g id="btn_video_volume" transform="translate(801.000000, 596.000000)">
+                <path d="M4.77586455,8.94640395 L4.77586455,15.1527746 L8.68295791,15.1527746 L13.3276224,18.5069897 L13.3276224,5.54777745 L8.68685422,8.94640395 L4.77586455,8.94640395 Z" id="路径-7"></path>
+                <path d="M17.7581347,17.2246668 C18.892529,15.9299079 19.599394,14.1031428 19.599394,12.0787489 C19.599394,9.89461369 18.7765728,7.94052687 17.4817469,6.63643153" id="路径" stroke-linecap="round" stroke-linejoin="round"></path>
+            </g>
+        </g>
+    </g>
+</svg>

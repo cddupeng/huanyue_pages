@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59 (86127) - https://sketch.com -->
+    <title>btn_lastimg_h</title>
+    <desc>Created with Sketch.</desc>
+    <g id="高保真" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用户端-广场-达人详情" transform="translate(-440.000000, -364.000000)">
+            <g id="btn_lastimg_h" transform="translate(440.000000, 364.000000)">
+                <circle id="椭圆形" fill="#000000" opacity="0.5" cx="24" cy="24" r="24"></circle>
+                <path d="M20.5610264,16.4393398 L26.9249874,22.8033009 C27.2483903,23.1267038 27.3932479,23.5610406 27.3595601,23.9838218 C27.3329834,24.327916 27.1880217,24.6649049 26.9246212,24.9283054 L26.9246212,24.9283054 L20.5606602,31.2922665 C19.9748737,31.8780529 19.0251263,31.8780529 18.4393398,31.2922665 C17.8535534,30.70648 17.8535534,29.7567326 18.4393398,29.1709461 L18.4393398,29.1709461 L23.744,23.865 L18.439706,18.5606602 C17.8539196,17.9748737 17.8539196,17.0251263 18.439706,16.4393398 C19.0254925,15.8535534 19.9752399,15.8535534 20.5610264,16.4393398 Z" id="形状结合" fill="#FFFFFF" opacity="0.699999988" transform="translate(22.682164, 23.865803) scale(-1, 1) translate(-22.682164, -23.865803) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

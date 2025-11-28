@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59 (86127) - https://sketch.com -->
+    <title>icon_able</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#D137C4" offset="0%"></stop>
+            <stop stop-color="#FFAE25" offset="100%"></stop>
+        </linearGradient>
+        <path d="M8,2 L14,2 L14,2 L14,9.2 C14,11.8509668 11.8509668,14 9.2,14 L8,14 C4.6862915,14 2,11.3137085 2,8 C2,4.6862915 4.6862915,2 8,2 Z" id="path-2"></path>
+    </defs>
+    <g id="高保真" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用户端-个人" transform="translate(-315.000000, -275.000000)">
+            <g id="编组-10" transform="translate(315.000000, 275.000000)">
+                <g id="矩形">
+                    <use fill="#F473C0" xlink:href="#path-2"></use>
+                    <use fill="url(#linearGradient-1)" xlink:href="#path-2"></use>
+                </g>
+                <g id="五星-实心" transform="translate(4.400000, 4.400000)" fill="#FDEB10" fill-rule="nonzero">
+                    <path d="M1.70453954,7.17084567 C1.47840327,7.27514081 1.22882936,7.08535171 1.25372155,6.82802237 L1.46237453,4.67109963 L0.0822625798,3.05449875 C-0.0823955792,2.86162737 0.0129384855,2.55454655 0.254458615,2.49980791 L2.27887264,2.0409828 L3.32137805,0.167630042 C3.44575299,-0.0558766806 3.75424701,-0.0558766806 3.87862195,0.167630042 L4.92112736,2.0409753 L6.94554139,2.49979291 C7.18706151,2.55453905 7.28239558,2.86161987 7.11773742,3.05449125 L5.73763263,4.67110713 L5.94628562,6.82802237 C5.97117064,7.08535171 5.72159673,7.27514081 5.49546046,7.17083817 L3.6,6.29661739 L1.70453954,7.17083817 L1.70453954,7.17084567 Z" id="路径"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59 (86127) - https://sketch.com -->
+    <title>icon_sxgsplogo</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="20" height="20" rx="3"></rect>
+        <linearGradient x1="10.5135204%" y1="89.4053571%" x2="83.8094388%" y2="16.1091837%" id="linearGradient-3">
+            <stop stop-color="#FF1122" offset="0.001982868%"></stop>
+            <stop stop-color="#FE163E" offset="46.29%"></stop>
+            <stop stop-color="#FF0070" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="高保真" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用户端-首页-黑" transform="translate(-542.000000, -475.000000)">
+            <g id="编组" transform="translate(106.000000, 468.000000)">
+                <g id="编组-19" transform="translate(436.000000, 7.000000)">
+                    <g id="首页">
+                        <mask id="mask-2" fill="white">
+                            <use xlink:href="#path-1"></use>
+                        </mask>
+                        <use id="蒙版" fill="#FFFFFF" xlink:href="#path-1"></use>
+                        <g mask="url(#mask-2)" id="编组">
+                            <g transform="translate(2.000000, 2.000000)">
+                                <g>
+                                    <path d="M0,8.48979592 C0,8.32653061 0,8.16326531 0,8 C0,3.59183673 3.59183673,0 8,0 C12.4081633,0 16,3.59183673 16,8 C16,12.4081633 12.4081633,16 8,16 C8,16 7.67346939,16 7.67346939,16 C6.69387755,15.9591837 5.91836735,15.2653061 5.71428571,14.3673469 L5.71428571,14.3673469 C5.34693878,12.2857143 3.71428571,10.6530612 1.59183673,10.2857143 L1.59183673,10.2857143 C0.734693878,10.0816327 0.0408163265,9.34693878 0,8.40816327 C0,8.36734694 0,8.32653061 0,8.28571429" id="路径" fill="url(#linearGradient-3)" fill-rule="nonzero"></path>
+                                    <path d="M6.90344828,10.9650282 C8.35172414,10.6466429 9.63448276,9.89047797 10.6275862,8.89552406 C11.1241379,8.41794618 11.1241379,7.5821849 10.6275862,7.10460703 C9.63448276,6.10965312 8.35172414,5.39328631 6.90344828,5.03510291 C6.2,4.87591028 5.49655172,5.27389184 5.28965517,5.91066234 C5.08275862,6.54743284 5,7.26379965 5,7.98016647 C5,8.69653328 5.12413793,9.37310193 5.28965517,10.0496706 C5.49655172,10.7262392 6.2,11.1242208 6.90344828,10.9650282 Z" id="路径" fill="#FFFFFF" fill-rule="nonzero"></path>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

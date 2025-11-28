@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="60px" height="60px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59 (86127) - https://sketch.com -->
+    <title>icon_success</title>
+    <desc>Created with Sketch.</desc>
+    <g id="高保真" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用户端-账号资料-更换手机第三步" transform="translate(-864.000000, -432.000000)">
+            <g id="编组-2" transform="translate(830.000000, 432.000000)">
+                <g id="编组-6" transform="translate(34.000000, 0.000000)">
+                    <circle id="椭圆形" fill="#81C438" cx="30" cy="30" r="30"></circle>
+                    <path d="M24,42.4142136 C22.8954305,42.4142136 22,41.5187831 22,40.4142136 C22,39.3096441 22.8954305,38.4142136 24,38.4142136 L33.999,38.4142136 L34,14.4142136 C34,13.3096441 34.8954305,12.4142136 36,12.4142136 C37.1045695,12.4142136 38,13.3096441 38,14.4142136 L37.9998461,40.389146 C37.9999486,40.3974897 38,40.4058456 38,40.4142136 C38,41.5187831 37.1045695,42.4142136 36,42.4142136 L24,42.4142136 Z" id="形状结合" fill="#FFFFFF" transform="translate(30.000000, 27.414214) rotate(-315.000000) translate(-30.000000, -27.414214) "></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

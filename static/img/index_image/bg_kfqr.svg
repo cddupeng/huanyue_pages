@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="160px" height="176px" viewBox="0 0 160 176" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59 (86127) - https://sketch.com -->
+    <title>bg_kfqr</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M147,4 C149.209139,4 151,5.790861 151,8 L151,19.222 L154.863961,23.0857864 C155.64501,23.866835 155.64501,25.133165 154.863961,25.9142136 L151,29.777 L151,166 C151,168.209139 149.209139,170 147,170 L9,170 C6.790861,170 5,168.209139 5,166 L5,8 C5,5.790861 6.790861,4 9,4 L147,4 Z" id="path-1"></path>
+        <filter x="-4.7%" y="-3.6%" width="109.3%" height="108.4%" filterUnits="objectBoundingBox" id="filter-2">
+            <feMorphology radius="0.5" operator="dilate" in="SourceAlpha" result="shadowSpreadOuter1"></feMorphology>
+            <feOffset dx="0" dy="1" in="shadowSpreadOuter1" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.062745098   0 0 0 0 0.0431372549   0 0 0 0 0.101960784  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="高保真" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用户端-首页-黑" transform="translate(-1185.000000, -2423.000000)">
+            <g id="编组-21备份" transform="translate(1185.000000, 2423.000000)">
+                <g id="编组-22">
+                    <g id="形状结合">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                        <use stroke="#30303F" stroke-width="1" fill="#222230" fill-rule="evenodd" xlink:href="#path-1"></use>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="25px" height="25px" viewBox="0 0 25 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59 (86127) - https://sketch.com -->
+    <title>btn_report_n</title>
+    <desc>Created with Sketch.</desc>
+    <g id="高保真" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用户端-视频页" transform="translate(-232.000000, -680.000000)">
+            <g id="编组-9" transform="translate(232.174113, 680.000000)">
+                <g id="编组-6" transform="translate(0.000000, 0.655802)">
+                    <path d="M17.1878516,8.64882536 L21.1752031,22.9432891 C21.3235945,23.475265 21.0126378,24.0268118 20.4806618,24.1752031 C20.3048926,24.2242329 20.1190582,24.2242329 19.9432891,24.1752031 L5.64882536,20.1878516 C5.11684938,20.0394602 4.80589263,19.4879135 4.95428401,18.9559375 C5.00051656,18.790196 5.08873389,18.6391882 5.21040494,18.5175171 L15.5175171,8.21040494 C15.9080414,7.81988065 16.5412064,7.81988065 16.9317307,8.21040494 C17.0534017,8.332076 17.1416191,8.48308387 17.1878516,8.64882536 Z" id="矩形" fill="#6A6B76" transform="translate(12.825887, 15.825887) rotate(-135.000000) translate(-12.825887, -15.825887) "></path>
+                    <rect id="矩形" fill="#222230" x="11.8258873" y="8.3441978" width="2" height="6" rx="1"></rect>
+                    <circle id="椭圆形" fill="#222230" cx="12.8258873" cy="16.3441978" r="1"></circle>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
